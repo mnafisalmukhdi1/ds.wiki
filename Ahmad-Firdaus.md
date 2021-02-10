@@ -1,4 +1,6 @@
+![Ahmad Firdaus](https://res.cloudinary.com/mnam23/image/upload/v1612922486/ds/firdaus.png)
+Ahmad Firdaus (lahir 5 April 2003, RSUD Sukamawar, Sukamawar) adalah wakil protagonis Detektif Sekolahan. Dia tinggal bersama Irsyad, (almh.) Tania, dan (alm.) Andri. Penampilan fisiknya, lebih rendah sedikit dari [[Muhammad Idris]]. Matanya berwarna coklat namun terlihat seperti kuning keemasan dan rambutnya sering ditata belah tengah.
 
-Ahmad Firdaus (lahir 5 April 2003, RSUD Sukamawar, Sukamawar) adalah seorang siswa MA Sukamawar.
+Idris diceritakan sebagai siswa baru [[MA Sukamawar]] dan memilih jurusan agama. Rumahnya tidak begitu jauh dari MA Sukamawar mengingat Tania yang dianggapnya sebagai ibu yang pernah menjadi Guru Bahasa Indonesia di sana hanya berjalan dari rumah untuk menuju kantor.
 
-Penampilan fisiknya, lebih rendah sedikit dari [[Muhammad Idris]]. Matanya berwarna coklat namun terlihat seperti kuning keemasan dan rambutnya sering ditata belah tengah. Pakaian favoritnya adalah kemeja lengan panjang, lebih sering mengenakan warna biru dengan garis-garis putih.
+Pakaian utamanya adalah seragam sekolah lengkap dengan jas almamater mengingat MA Sukamawar adalah swasta. Pakaian favoritnya adalah kemeja lengan panjang, lebih sering mengenakan warna biru dengan garis-garis putih.
