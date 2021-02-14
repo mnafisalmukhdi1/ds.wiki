@@ -1,4 +1,4 @@
-![Muhammad Idris](https://res.cloudinary.com/mnam23/image/upload/c_thumb,w_200,g_face/v1612922481/ds/idris.png)
+![Muhammad Idris](https://res.cloudinary.com/mnam23/image/upload/c_thumb,w_200,g_face/v1612922481/works/ds/idris.png)
 
 Muhammad Idris (menyebutkan lahir di Kota Kebun Melati pada 2 Safar 1424 namun faktanya lahir di RSUD Sukamawar, Sukamawar pada 5 April 2003) adalah protagonis dari Detektif Sekolahan. Dia adalah anak laki-laki dari Abdul Hamid dan Mina Hamidah. Rambutnya sering tidak ditata namun tetap bagus dipandang dan mata biru menjadi identitasnya. Posturnya lebih tinggi sedikit dibanding [[Ahmad Firdaus]].
 
